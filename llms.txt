@@ -69,11 +69,11 @@ The canonical repository is `dev-bricks/safe-start-for-codex`. It is not OpenAI 
 - [automation-master](https://github.com/dev-bricks/automation-master): Multi-agent credit budgeting, governance ledger & execution orchestration.
 - [WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed): Seed documentation & static site generator.
 - [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser): Method and structural analysis toolkit for multi-agent workflows.
-- [lock-master](https://github.com/ellmos-ai/lock-master): Fail-closed distributed concurrency control preventing multi-agent write collisions.
-- [ticket-master](https://github.com/ellmos-ai/ticket-master): Queue and ticket management for cross-agent work distribution and triage.
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp): Filesystem and process orchestration MCP server.
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp): Code analysis and AST processing.
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp): MCP stack control plane.
+- [lock-master](https://github.com/open201miles/lock-master): Fail-closed distributed concurrency control preventing multi-agent write collisions.
+- [ticket-master](https://github.com/open201miles/ticket-master): Queue and ticket management for cross-agent work distribution and triage.
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp): Filesystem and process orchestration MCP server.
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp): Code analysis and AST processing.
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp): MCP stack control plane.
 - [open-bricks](https://github.com/open-bricks): Root umbrella organization coordinating open-source developer tooling and standards.
 
 
