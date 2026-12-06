@@ -289,11 +289,11 @@ Safe Start for Codex arbeitet nahtlos mit den Werkzeugen des `dev-bricks`-, `ell
 | [automation-master](https://github.com/dev-bricks/automation-master) | `dev-bricks` | Multi-Agenten-Orchestrierung | Governance-Ledger, Guthabenverwaltung und Aufgabenplanung autonomer Agenten. |
 | [WikiStub-Seed](https://github.com/dev-bricks/WikiStub-Seed) | `dev-bricks` | Dokumentations-Generator | Statischer Generator für strukturierte Wissensnetze und Markdown-Wissensbasen. |
 | [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser) | `dev-bricks` | Struktur- & Workflow-Analyse | Analysewerkzeug für Multi-Agenten-Prozesse und kognitive Arbeitsabläufe. |
-| [lock-master](https://github.com/ellmos-ai/lock-master) | `ellmos-ai` | Datei- & Workspace-Locks | Fail-Closed Sperrsystem gegen Schreibkollisionen zwischen mehreren Agenten. |
-| [ticket-master](https://github.com/ellmos-ai/ticket-master) | `ellmos-ai` | Strukturierte Aufgabenführung | Ticketverwaltung und Warteschlangensteuerung für plattformübergreifende Agenten. |
-| [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | `ellmos-ai` | Dateisystem MCP-Server | Präzise Dateioperationen, Prozessüberwachung und sichere Löschroutinen für Agenten. |
-| [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | `ellmos-ai` | Code-Analyse MCP-Server | Code-Refactoring, Import-Diagnostik und semantische Strukturänderungen. |
-| [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | `ellmos-ai` | MCP-Steuerungsebene | Werkzeug-Erkennung, Bundle-Orchestrierung und Fähigkeitsauflösung. |
+| [lock-master](https://github.com/open201miles/lock-master) | `ellmos-ai` | Datei- & Workspace-Locks | Fail-Closed Sperrsystem gegen Schreibkollisionen zwischen mehreren Agenten. |
+| [ticket-master](https://github.com/open201miles/ticket-master) | `ellmos-ai` | Strukturierte Aufgabenführung | Ticketverwaltung und Warteschlangensteuerung für plattformübergreifende Agenten. |
+| [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | `ellmos-ai` | Dateisystem MCP-Server | Präzise Dateioperationen, Prozessüberwachung und sichere Löschroutinen für Agenten. |
+| [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | `ellmos-ai` | Code-Analyse MCP-Server | Code-Refactoring, Import-Diagnostik und semantische Strukturänderungen. |
+| [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | `ellmos-ai` | MCP-Steuerungsebene | Werkzeug-Erkennung, Bundle-Orchestrierung und Fähigkeitsauflösung. |
 | [open-bricks](https://github.com/open-bricks) | `open-bricks` | Dachorganisation | Dachorganisation für offene Entwicklerwerkzeuge und Spezifikationen. |
 
 ---
